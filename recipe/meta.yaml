@@ -3,7 +3,7 @@
 
 package:
   name: r-officedown
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3febf9e36dceecbdffed085628e6e86581e1212896020c64a8e793b362c63776
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
